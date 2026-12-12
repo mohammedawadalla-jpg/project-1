@@ -6,3 +6,4 @@
 # ============================================================
 student_name = "HASHEM MOHAMMED AWADALLA NOUR EDDIN"
 matric_no = "A26KM4019"
+print(student_name, matric_no)
